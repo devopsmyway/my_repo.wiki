@@ -1,0 +1,1 @@
+https://devopsmyway.com/linux-command-line-tutorial-for-beginners-i/
